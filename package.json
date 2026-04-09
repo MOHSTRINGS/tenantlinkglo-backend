@@ -1,12 +1,24 @@
 {
   "name": "tenantlinkglo-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "TenantLinkGlo Backend API",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "dependencies": {
+    "express": "4.18.2",
+    "cors": "2.8.5",
+    "dotenv": "16.3.1",
+    "axios": "1.6.2",
+    "cheerio": "1.0.0-rc.12",
+    "multer": "1.4.5-lts.1",
+    "bcryptjs": "2.4.3",
+    "jsonwebtoken": "9.0.2",
+    "nodemailer": "6.9.7",
+    "uuid": "9.0.1",
+    "helmet": "7.1.0",
+    "morgan": "1.10.0",
+    "express-rate-limit": "7.1.5"
+  }
 }
