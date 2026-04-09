@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/*.json
+uploads/photos/*
+uploads/videos/*
+uploads/landlords/*
+*.log
+.DS_Store
